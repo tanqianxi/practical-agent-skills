@@ -17,6 +17,11 @@ in English and Chinese.
 | [fact-check-brief](skills/fact-check-brief/) | Splits a claim into checkable statements, weighs the evidence, and reports verdicts with confidence levels. Never invents sources. |
 | [listing-quality-checker](skills/listing-quality-checker/) | Scores an online product listing for search keywords, clarity of contents, risky claims, and delivery/after-sales notes, with concrete rewrites. |
 | [prompt-tuner](skills/prompt-tuner/) | Diagnoses why a prompt underperforms, rewrites it with structure, and proves the fix with test cases and acceptance criteria. |
+| [email-reply-drafter](skills/email-reply-drafter/) | Extracts what the sender wants, then drafts concise and formal replies from only the facts you provide — no invented commitments. |
+| [spreadsheet-cleanup-plan](skills/spreadsheet-cleanup-plan/) | Diagnoses duplicates, format mixes, blanks, and formula risks, then plans the cleanup with backups and before/after reconciliation. |
+| [study-flashcards](skills/study-flashcards/) | Turns notes or articles into one-idea-per-card Q&A flashcards with a spaced-repetition review schedule. |
+| [resume-bullet-polisher](skills/resume-bullet-polisher/) | Rewrites resume bullets verb-first and results-led, using only your real numbers — never invented metrics. |
+| [code-review-checklist](skills/code-review-checklist/) | Reviews code for correctness, security, performance, and readability, with severity levels and exact locations. |
 
 ## How to use
 
@@ -56,7 +61,7 @@ example. Run the validator before submitting.
 
 ## 中文说明
 
-这是一个免费分享的实用 AI 智能体技能合集：5 个拿来就能用的技能，
+这是一个免费分享的实用 AI 智能体技能合集：10 个拿来就能用的技能，
 每个都是一个 `SKILL.md` 文件，包含使用场景、操作步骤、输出模板、
 注意事项和中英示例。支持技能目录的 AI 助手把文件夹放进去即可；
 不支持的，把 `SKILL.md` 全文粘贴给 AI 当指令一样能用。全部免费，
