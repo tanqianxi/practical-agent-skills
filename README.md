@@ -27,6 +27,7 @@ in English and Chinese.
 | [trend-reversal-judgment](skills/trend-reversal-judgment/) | Judges trend reversals in three stages — EMA9×EMA52 warning, EMA21×EMA52 confirmation with slope agreement, then the pullback to EMA21 — with structure, separation, and ADX grading strength. |
 | [pullback-zone-planning](skills/pullback-zone-planning/) | Defines the waiting zone for a confirmed reversal's pullback or bounce — breakout base edge, EMA21, and 38.2–61.8% retracement overlap — then stages entries on the lower timeframe inside the zone. |
 | [take-profit-planning](skills/take-profit-planning/) | Sets one take-profit target before entry, capped at 1.5 ATR — the nearer of the first opposing structure level and 1.5 ATR from entry — and never extends it mid-trade. |
+| [contract-trading-strategy](skills/contract-trading-strategy/) | 合约交易策略 — the five trading skills above merged into one end-to-end pipeline: reversal warning/confirmation, trend lines, pullback zone, rejection trigger in two batches, and a 1.5 ATR-capped target. |
 
 ## How to use
 
@@ -66,7 +67,7 @@ example. Run the validator before submitting.
 
 ## 中文说明
 
-这是一个免费分享的实用 AI 智能体技能合集：15 个拿来就能用的技能，
+这是一个免费分享的实用 AI 智能体技能合集：16 个拿来就能用的技能，
 每个都是一个 `SKILL.md` 文件，包含使用场景、操作步骤、输出模板、
 注意事项和中英示例。支持技能目录的 AI 助手把文件夹放进去即可；
 不支持的，把 `SKILL.md` 全文粘贴给 AI 当指令一样能用。全部免费，
