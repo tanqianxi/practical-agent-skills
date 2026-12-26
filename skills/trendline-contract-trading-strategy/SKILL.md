@@ -1,6 +1,6 @@
 ---
 name: trendline-contract-trading-strategy
-description: 趋势线合约交易策略 — a complete trendline-based futures/contract trading strategy in one system: draw an honest trend line from real swings, wait for a body-close break through it, wait for price to retest the broken line (pullback or bounce), enter in two batches on rejection (15m rejection small, then 1H rejection or 15m structure confirmation main), and take profit at the nearer of the first opposing level and 1.5 ATR. Use when someone wants the trendline system end to end. Separate from the EMA-based contract strategy; never enters on the break itself and never chases a retest that never comes.
+description: "趋势线合约交易策略 — a complete trendline-based futures/contract trading strategy in one system: draw an honest trend line from real swings, wait for a body-close break through it, wait for price to retest the broken line (pullback or bounce), enter in two batches on rejection (15m rejection small, then 1H rejection or 15m structure confirmation main), and take profit at the nearer of the first opposing level and 1.5 ATR. Use when someone wants the trendline system end to end. Separate from the EMA-based contract strategy; never enters on the break itself and never chases a retest that never comes."
 ---
 
 # Trendline Contract Trading Strategy（趋势线合约交易策略）
