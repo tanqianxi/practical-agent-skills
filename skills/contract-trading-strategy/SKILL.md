@@ -1,6 +1,6 @@
 ---
 name: contract-trading-strategy
-description: A complete futures/contract trading strategy in one pipeline — judge the trend reversal in stages (EMA9×EMA52 warning, EMA21×EMA52 confirmation), draw honest trend lines, define the pullback/bounce waiting zone from the breakout base, EMA21, and retracement overlap, trigger in two batches on the lower timeframe when price rejects the zone, and take profit at the nearer of the first opposing level and 1.5 ATR. Use when someone wants one end-to-end plan — direction, waiting zone, entry trigger, stop, and target — instead of separate indicators. Never chases extension after confirmation and never moves the target farther mid-trade.
+description: A complete futures/contract trading strategy in one pipeline — judge the trend reversal in stages (EMA9×EMA52 warning, EMA21×EMA52 confirmation), draw honest trend lines, define the pullback/bounce waiting zone from the breakout base, EMA21, and retracement overlap, trigger in two batches when price rejects the zone (15m rejection small, then 1H rejection or 15m structure confirmation main), and take profit at the nearer of the first opposing level and 1.5 ATR. Use when someone wants one end-to-end plan — direction, waiting zone, entry trigger, stop, and target — instead of separate indicators. Never chases extension after confirmation and never moves the target farther mid-trade.
 ---
 
 # Contract Trading Strategy（合约交易策略）
@@ -107,13 +107,21 @@ distance from price. Never widen the zone after price arrives.
 Outside the zone, lower-timeframe signals are ignored. Inside it,
 drop to ~1/4 of the main timeframe (1H → 15m):
 
-- **Batch 1 — lower-timeframe rejection**: closed 15m candle in
-  the zone, rejection wick ≥ ~40% of range, close in the far third
-  away from the zone's far edge, volume expanding vs recent 15m
-  average. Fast but noisy — first batch only.
-- **Batch 2 — structure confirmation**: 15m higher low (long) /
-  lower high (short) after the rejection, or main-timeframe close
-  back out of the zone on the trend side.
+- **Batch 1 — lower-timeframe rejection (small size)**: closed 15m
+  candle in the zone, rejection wick ≥ ~40% of range, close in the
+  far third away from the zone's far edge, volume expanding vs
+  recent 15m average. Fast but noisy — this batch buys presence,
+  sized to survive a second dip toward the stop.
+- **Batch 2 — confirmation (main size)**, either path qualifies:
+  (a) a closed **main-timeframe (1H) rejection candle** in the zone
+  — long rejection wick, close in the far third, volume expanding;
+  or (b) **15m structure stepping the right way** after the first
+  rejection — successively higher lows for a long, successively
+  lower highs for a short. If neither appears, batch 2 never
+  fills; a stopped batch 1 then costs only the small size. In a
+  Dec 2026 BTC 1H sample, 15m-only triggering took 5 trades
+  (3 wins), 1H-only took 2 (both wins) but missed most setups —
+  the two batches split the difference.
 - Grade the rejection with three evidence layers: approach
   (tired/shrinking into the zone vs expanding momentum), candle
   (wick share, close location, body, volume ≥ ~1.2× average,
