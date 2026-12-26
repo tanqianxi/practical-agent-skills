@@ -1,18 +1,21 @@
 ---
 name: contract-trading-strategy
-description: A complete futures/contract trading strategy in one pipeline — judge the trend reversal in stages (EMA9×EMA52 warning, EMA21×EMA52 confirmation), draw honest trend lines, define the pullback/bounce waiting zone from the breakout base, EMA21, and retracement overlap, trigger in two batches when price rejects the zone (15m rejection small, then 1H rejection or 15m structure confirmation main), and take profit at the nearer of the first opposing level and 1.5 ATR. Use when someone wants one end-to-end plan — direction, waiting zone, entry trigger, stop, and target — instead of separate indicators. Never chases extension after confirmation and never moves the target farther mid-trade.
+description: A complete futures/contract trading strategy in one pipeline — judge the trend reversal in stages (EMA9×EMA52 warning, EMA21×EMA52 confirmation), define the pullback/bounce waiting zone from the breakout base, EMA21, and retracement overlap, trigger in two batches when price rejects the zone (15m rejection small, then 1H rejection or 15m structure confirmation main), and take profit at the nearer of the first opposing level and 1.5 ATR. Use when someone wants one end-to-end plan — direction, waiting zone, entry trigger, stop, and target — instead of separate indicators. Never chases extension after confirmation and never moves the target farther mid-trade.
 ---
 
 # Contract Trading Strategy（合约交易策略）
 
-One pipeline, five stages. Each stage answers one question and hands
+One pipeline, four stages. Each stage answers one question and hands
 a number to the next:
 
 1. **Has the trend turned?** — reversal judgment in stages.
-2. **Where are the lines?** — honest trend lines, priced.
-3. **Where do I wait?** — the pullback/bounce zone.
-4. **Has price rejected the zone?** — the entry trigger.
-5. **Where do I get out?** — one target, capped at 1.5 ATR.
+2. **Where do I wait?** — the pullback/bounce zone.
+3. **Has price rejected the zone?** — the entry trigger.
+4. **Where do I get out?** — one target, capped at 1.5 ATR.
+
+Trend-line drawing and break/retest trading are a separate strategy
+with its own skill (trendline-drawing); they are deliberately not
+part of this pipeline.
 
 The philosophy: confirmation is late by design, so never chase it;
 the money is made waiting at a pre-defined zone, entering on
@@ -61,29 +64,7 @@ flip the swing sequence.
 - One parameter set, stated in every report. EMA20×EMA50 behaves
   almost like EMA21×EMA52; pick one and keep it.
 
-### Stage 2 — Trend lines: drawn honestly, priced every candle
-
-- Anchors are real swings: a swing low is below the lows of at
-  least two candles on each side (mirror for highs), well separated
-  with a visible leg between them. Rising swing lows carry an
-  uptrend line underneath; falling swing highs carry a downtrend
-  line above. No swing sequence, no line.
-- Fix one anchoring rule — wick to wick, or body to body when one
-  spike wick would tilt the line — and keep it for every anchor and
-  touch. The line must not slice through candle bodies; if it does,
-  the anchors are wrong.
-- Slope is measured in ATR per candle, not screen degrees:
-  under ~0.05 shallow/durable, 0.05–0.15 normal, above ~0.2 steep
-  (its break usually means deceleration, not reversal).
-- Grade by honest touches (reaction within 0.1–0.25 ATR of the
-  line): 2 = candidate, 3+ = working, 4+ over a long span = strong.
-- A wick through that closes back is a test/sweep, not a break.
-  A break is a close beyond the line, stronger when structure
-  breaks with it. After a break the line flips role on retest.
-- Never re-anchor repeatedly to keep a view alive. Report the
-  line's price this candle and next, and distance in ATR.
-
-### Stage 3 — Pullback/bounce zone: where to wait
+### Stage 2 — Pullback/bounce zone: where to wait
 
 Confirmation arrives extended, so define the waiting zone from
 three references (turn up shown; mirror for turn down):
@@ -102,7 +83,7 @@ first batch only) and standard (EMA21 + base edge + ~50%).
 Report zone top/bottom, width in ATR, defining references, and
 distance from price. Never widen the zone after price arrives.
 
-### Stage 4 — Rejection trigger: two batches inside the zone
+### Stage 3 — Rejection trigger: two batches inside the zone
 
 Outside the zone, lower-timeframe signals are ignored. Inside it,
 drop to ~1/4 of the main timeframe (1H → 15m):
@@ -132,9 +113,9 @@ drop to ~1/4 of the main timeframe (1H → 15m):
   bodies stack, retest holds — premise over, stand aside).
 - Total risk across both batches is fixed before batch 1 fills.
   Stop sits beyond the zone's far edge plus ~0.3 ATR buffer,
-  total stop distance preferably ≤ ~1 ATR (see Stage 5).
+  total stop distance preferably ≤ ~1 ATR (see Stage 4).
 
-### Stage 5 — Take profit: first level or 1.5 ATR, whichever nearer
+### Stage 4 — Take profit: first level or 1.5 ATR, whichever nearer
 
 ```
 take-profit distance = min(distance to first opposing level, 1.5 ATR)
@@ -173,8 +154,6 @@ Stage: no signal | warning | confirmed | zone watch | triggered
 Structure: HH/HL | LH/LL | range; last swing flip <what, when>
 Averages: EMA9 <v> / EMA21 <v> / EMA52 <v>; separation <x> ATR;
   EMA52 slope up/flat/down; ADX <v> rising/falling
-Trend line: anchors <time,price>→<time,price>, rule wick/body,
-  slope <x> ATR/candle, touches <n>, grade, line price now/next
 Waiting zone: <bottom>–<top> (<x> ATR wide) defined by
   <base edge / EMA21 / retracement>; distance <points>/<x> ATR
 Trigger: 15m rejection evidence <wick %, close third, volume ×>
