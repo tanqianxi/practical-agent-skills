@@ -22,6 +22,7 @@ in English and Chinese.
 | [study-flashcards](skills/study-flashcards/) | Turns notes or articles into one-idea-per-card Q&A flashcards with a spaced-repetition review schedule. |
 | [resume-bullet-polisher](skills/resume-bullet-polisher/) | Rewrites resume bullets verb-first and results-led, using only your real numbers — never invented metrics. |
 | [code-review-checklist](skills/code-review-checklist/) | Reviews code for correctness, security, performance, and readability, with severity levels and exact locations. |
+| [trendline-drawing](skills/trendline-drawing/) | Draws and grades price-chart trend lines honestly — real swing anchors, one anchoring rule, slope in ATR per candle, touches counted, breaks judged by closes plus structure. |
 
 ## How to use
 
@@ -61,7 +62,7 @@ example. Run the validator before submitting.
 
 ## 中文说明
 
-这是一个免费分享的实用 AI 智能体技能合集：10 个拿来就能用的技能，
+这是一个免费分享的实用 AI 智能体技能合集：11 个拿来就能用的技能，
 每个都是一个 `SKILL.md` 文件，包含使用场景、操作步骤、输出模板、
 注意事项和中英示例。支持技能目录的 AI 助手把文件夹放进去即可；
 不支持的，把 `SKILL.md` 全文粘贴给 AI 当指令一样能用。全部免费，
