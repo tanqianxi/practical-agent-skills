@@ -26,6 +26,7 @@ in English and Chinese.
 | [level-rejection-judgment](skills/level-rejection-judgment/) | Judges whether price truly rejected a level or trend line — bounce refused at resistance, pullback refused at support, retest of a broken line — grading approach, candle evidence, and follow-through against sweep and acceptance. |
 | [trend-reversal-judgment](skills/trend-reversal-judgment/) | Judges trend reversals in three stages — EMA9×EMA52 warning, EMA21×EMA52 confirmation with slope agreement, then the pullback to EMA21 — with structure, separation, and ADX grading strength. |
 | [pullback-zone-planning](skills/pullback-zone-planning/) | Defines the waiting zone for a confirmed reversal's pullback or bounce — breakout base edge, EMA21, and 38.2–61.8% retracement overlap — then stages entries on the lower timeframe inside the zone. |
+| [stage-structure-strategy](skills/stage-structure-strategy/) | Stage and Structure Strategy（阶段和结构策略）: judge market stage from swing structure, momentum, then position; enter in three batches on structural turns; take profit by signals, not fixed multiples. |
 
 ## How to use
 
