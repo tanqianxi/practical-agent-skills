@@ -82,13 +82,18 @@ on every batch.
 - **Batch A — structural turn, first expression.** Decay signal is
   established (lower high + fading momentum to short; higher low +
   strengthening momentum to long). Enter at the resistance/support zone
-  or after a rejection candle confirms. Do not wait for the cross.
-- **Batch B — bounce/pullback refused, add.** In a downtrend, price
-  bounces into the resistance zone and is refused; in an uptrend, price
-  pulls back to the support zone and holds. Add the second batch.
+  as soon as the structure turn is established. Do not wait for the
+  cross, and do not wait for a rejection candle — wick shape is not a
+  trigger in this strategy.
+- **Batch B — bounce/pullback into the zone, add.** In a downtrend,
+  price bounces into the resistance overlap zone while the short
+  structure (lower highs, lower lows) is still intact; in an uptrend,
+  price pulls back to the support overlap zone while the long structure
+  holds. Add the second batch at the zone — no rejection candle needed.
 - **Batch C — confirmed, add last.** After EMA21 crosses EMA52 confirms
   the trend, price pulls back to the EMA band and holds (long) or
-  bounces to the band and is refused (short). Add the final batch.
+  bounces to the band while the short structure holds (short). Add the
+  final batch.
 
 If a batch's chance never comes, do not force the full size. In a strong
 trend the post-confirmation pullback may be shallow or absent, which is
@@ -100,17 +105,26 @@ Entry guardrails:
 
 - Reward-to-risk >= 1.5R or no entry. The multiple only tests whether
   the entry is worth it; it is not the take-profit rule.
-- Stop beyond the structure/rejection candle with a buffer, roughly
+- Stop beyond the structure invalidation point with a buffer, roughly
   0.7–1.5 ATR. Never tighten the stop just to manufacture 1.5R.
   Single-trade actual loss at the stop <= about 1.5% of account; if the
   stop distance breaks that, cut the batch size, not the stop.
 - Position must be an overlap zone (EMA band, prior high/low flip,
   retracement area confirming each other). Touching a moving average
   alone is not a zone.
-- Rejection/confirmation candle: wick >= 40% of range, close on the
-  correct half, volume in agreement. If price misses the planned zone
-  but prints an obvious rejection, judge it on its merits and recompute
-  reward-to-risk from the actual entry — do not wait for a dead price.
+- Structure only, no rejection-candle filter: entry triggers are the
+  swing sequence turning (higher lows + higher highs to long; lower
+  highs + lower lows to short), momentum agreement, and position in
+  the overlap zone with reward-to-risk >= 1.5R. Wick length and close
+  location of a single candle neither trigger nor veto an entry. If
+  price misses the planned zone but the structure turn is established,
+  judge it on its merits and recompute reward-to-risk from the actual
+  entry — do not wait for a dead price.
+- Flip rule: when the short structure breaks (lows and highs both step
+  up), trade long; when the long structure breaks (lows and highs both
+  step down), trade short. The break of the opposing structure is the
+  signal — a plan built on the old structure is cancelled even if its
+  price zone is reached afterwards, because structure outranks position.
 - One location, one attempt. Once tested, it is used up.
 - A pre-placed limit may float toward price by a small fixed amount
   (e.g. 50 points on BTC 1H) only if reward-to-risk stays >= 1.5R.
@@ -187,7 +201,7 @@ Review: previous round [what happened], one lesson [change next time]
 
 Example 1 (turn down): 1H highs step 50227 -> 50123 -> 50446, then
 50313 and 50287 with 48–59% upper wicks and shrinking volume on pushes:
-stage = high range decaying. A bounce rejection at 49818 only pays
+stage = high range decaying. A bounce into the zone at 49818 only pays
 1.27R to support, so no entry. Next session a 59% upper-wick candle
 closes 50174 with volume ratio 0.62: batch A short, stop 50550, 2.3R to
 support. Half out at 1R; remainder exits after a 2.88x volume smash
