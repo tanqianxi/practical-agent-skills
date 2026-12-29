@@ -1,6 +1,6 @@
 ---
 name: stage-structure-strategy
-description: "Stage and Structure Strategy（阶段和结构策略）: judge market stage and trend from price structure before indicators, enter in three batches on structural turns, and exit by signals instead of fixed multiples. Use when analysing a chart for trend stage, planning entries around a possible reversal, sizing staged positions, or deciding when to take profit."
+description: "Stage and Structure Strategy（阶段和结构策略）: structure-only trading framework — judge market stage from swing structure, momentum, then position; when the short structure breaks trade long, when the long structure breaks trade short; enter in three batches, exit by signals instead of fixed multiples, no rejection-candle filter. Use when analysing a chart for trend stage, planning entries around a structural turn, sizing staged positions, or deciding when to take profit."
 ---
 
 # Stage and Structure Strategy（阶段和结构策略）
