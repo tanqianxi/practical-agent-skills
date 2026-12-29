@@ -212,11 +212,13 @@ Example 2 (no trade): price bounces into the EMA band after a volume
 climax low, higher lows forming, but the swing high is still lower than
 the previous one and the 4H background is still down. Structure has not
 turned; a long here is counter-structure. The plan is the mirror batch:
-wait for the bounce to be refused in the resistance overlap zone, or
+wait for a bounce into the resistance overlap zone while the short
+structure is still intact, or
 stand aside if price closes through the prior swing high, which
 invalidates the short plan and reopens the long question on a pullback.
 
 中文示例：高位高点逐步降低、冲高长上影、涨K缩量，先判高位横盘
-衰减；反弹到均线带与前高翻转重叠区收拒绝K才开B批空，赔率不足
+衰减；只看结构：空结构未破坏时反弹到均线带与前高翻转重叠区开B批空，
+不看拒绝K，空结构一破坏就翻多，赔率不足
 1.5R 就等；约1R走一半，剩余看支撑、放量高潮衰竭、结构转多
 哪个先到走哪个。每轮汇报先报4H阶段、再报1H阶段，最后才是计划。
