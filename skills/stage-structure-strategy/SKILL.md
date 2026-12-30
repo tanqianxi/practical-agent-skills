@@ -222,3 +222,42 @@ invalidates the short plan and reopens the long question on a pullback.
 不看拒绝K，空结构一破坏就翻多，赔率不足
 1.5R 就等；约1R走一半，剩余看支撑、放量高潮衰竭、结构转多
 哪个先到走哪个。每轮汇报先报4H阶段、再报1H阶段，最后才是计划。
+
+## Three stages after a structural turn (complete version, 2026-12-30)
+
+After the structure flips, the new direction runs through three stages.
+Down and up are mirror images. One wave offers two to three chances,
+all in the early and mature stages; the decay stage opens no new
+same-direction batch.
+
+Down direction (after flipping short):
+1. Early decline: 1H closes through support, script flips short; highs
+   start stepping down, lows step down, down-volume expands. Batch A:
+   short into the bounce at resistance.
+2. Mature decline: highs and lows step down steadily, EMA21 crosses
+   below EMA52 confirming, down-volume dominates. The fattest part;
+   every bounce is a chance. Batch B.
+3. Decay: lows keep rising, double low holds, down-volume shrinks,
+   price closes above EMA7. Stop shorting; wait only for a flip or for
+   decay to end.
+
+Up direction (after flipping long):
+1. Early rise: 1H closes above the invalidation line, script flips
+   long; lows rise, highs rise, up-volume expands. Batch A: long the
+   pullback at support.
+2. Mature rise: highs and lows step up steadily, EMA21 crosses above
+   EMA52 confirming, up-volume dominates. Every pullback is a chance.
+   Batch B.
+3. Decay: highs step down, up-volume shrinks, long upper wicks. Stop
+   longing; wait only for a flip or for decay to end.
+
+Cycle: decay has only two exits — the structure flips into the opposite
+direction's early stage, or decay ends and the original structure
+re-confirms and continues (for example, short-side decay ends with a
+close through support, returning to mature decline).
+
+Hard rule: only trade and only give a strategy in the early and mature
+stages after a structural turn. In the decay stage, do not trade and do
+not give a strategy at all — decay-stage entries get stopped out and
+swept. During decay, report only the stage judgement and the two exit
+conditions (flip level, continuation level).
