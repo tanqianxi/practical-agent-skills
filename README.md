@@ -27,6 +27,9 @@ in English and Chinese.
 | [trend-reversal-judgment](skills/trend-reversal-judgment/) | Judges trend reversals in three stages — EMA9×EMA52 warning, EMA21×EMA52 confirmation with slope agreement, then the pullback to EMA21 — with structure, separation, and ADX grading strength. |
 | [pullback-zone-planning](skills/pullback-zone-planning/) | Defines the waiting zone for a confirmed reversal's pullback or bounce — breakout base edge, EMA21, and 38.2–61.8% retracement overlap — then stages entries on the lower timeframe inside the zone. |
 | [stage-structure-strategy](skills/stage-structure-strategy/) | Stage and Structure Strategy（阶段和结构策略）: structure-only framework — short structure breaks, trade long; long structure breaks, trade short. Three-batch entries, signal-based exits, no rejection-candle filter. |
+| [error-log-triage](skills/error-log-triage/) | Triages errors, stack traces, and logs into proven facts, ranked hypotheses with confidence labels, and the smallest next check. |
+| [decision-comparison](skills/decision-comparison/) | Compares options with deal-breakers first, weighted criteria, honest scores, and a sensitivity check showing what would flip the result. |
+| [content-repurposer](skills/content-repurposer/) | Turns one finished piece into summaries, posts, FAQs, and checklists that trace back to the source — no invented facts, quotes, or numbers. |
 
 ## How to use
 
@@ -66,7 +69,7 @@ example. Run the validator before submitting.
 
 ## 中文说明
 
-这是一个免费分享的实用 AI 智能体技能合集：15 个拿来就能用的技能，
+这是一个免费分享的实用 AI 智能体技能合集：18 个拿来就能用的技能，
 每个都是一个 `SKILL.md` 文件，包含使用场景、操作步骤、输出模板、
 注意事项和中英示例。支持技能目录的 AI 助手把文件夹放进去即可；
 不支持的，把 `SKILL.md` 全文粘贴给 AI 当指令一样能用。全部免费，
